@@ -18,6 +18,7 @@ munge$results <- supermunge(
                 process=F,
                 filter.maf = 0.01,
                 filter.info = 0.6,
+                filter.or = 10000 #this filters everything above 10000 rather than below
                 filter.chr = list(23,24,25,26) #remove chromosomes 23, 24, 25 and 26 using PLINK numeric format
     )
 ```
